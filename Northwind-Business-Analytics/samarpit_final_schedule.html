@@ -1,0 +1,166 @@
+
+<style>
+.w{padding:1rem 0;font-family:var(--font-sans)}
+.sl{font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--color-text-secondary);margin:1.4rem 0 .6rem}
+.block{display:flex;gap:12px;align-items:flex-start;margin-bottom:7px}
+.tc{min-width:92px;font-size:12px;color:var(--color-text-secondary);padding-top:12px;text-align:right;flex-shrink:0}
+.card{flex:1;border-radius:var(--border-radius-lg);border:0.5px solid var(--color-border-tertiary);padding:10px 14px;background:var(--color-background-primary)}
+.ct{font-size:14px;font-weight:500;color:var(--color-text-primary);margin:0 0 2px}
+.cs{font-size:12px;color:var(--color-text-secondary);margin:0;line-height:1.5}
+.badge{display:inline-block;font-size:11px;padding:2px 8px;border-radius:var(--border-radius-md);margin-top:5px}
+.bp{background:#EEEDFE;color:#3C3489}
+.bt{background:#E1F5EE;color:#0F6E56}
+.ba{background:#FAEEDA;color:#633806}
+.bb{background:#E6F1FB;color:#0C447C}
+.bc{background:#FAECE7;color:#712B13}
+.bg{background:#F1EFE8;color:#444441}
+.warn{background:#FCEBEB;border-radius:var(--border-radius-md);padding:9px 13px;font-size:12px;color:#791F1F;margin-bottom:1rem;border:0.5px solid #F09595}
+.ok{background:#EAF3DE;border-radius:var(--border-radius-md);padding:9px 13px;font-size:12px;color:#27500A;margin-bottom:.5rem;border:0.5px solid #C0DD97}
+.divider{border:none;border-top:0.5px solid var(--color-border-tertiary);margin:1.2rem 0}
+.tag-kept{background:#E1F5EE;color:#0F6E56;font-size:10px;padding:1px 6px;border-radius:4px;margin-left:6px;vertical-align:middle}
+.tag-changed{background:#FAEEDA;color:#633806;font-size:10px;padding:1px 6px;border-radius:4px;margin-left:6px;vertical-align:middle}
+.tag-cut{background:#FCEBEB;color:#791F1F;font-size:10px;padding:1px 6px;border-radius:4px;margin-left:6px;vertical-align:middle}
+</style>
+<div class="w">
+  <div class="warn"><i class="ti ti-alert-triangle" aria-hidden="true" style="font-size:14px;vertical-align:-2px;margin-right:5px"></i>Your original plan = 16 hrs. Revised = 12 hrs. Sustainable and actually executable.</div>
+
+  <p class="sl">Morning</p>
+
+  <div class="block">
+    <div class="tc">6:00 – 7:00</div>
+    <div class="card">
+      <p class="ct"><i class="ti ti-run" aria-hidden="true" style="font-size:14px;margin-right:5px;vertical-align:-2px"></i>Physical activity <span class="tag-kept">kept</span></p>
+      <p class="cs">Gym / walk / run. Sets your focus for the entire day.</p>
+      <span class="badge bg">1 hr</span>
+    </div>
+  </div>
+
+  <div class="block">
+    <div class="tc">7:00 – 8:00</div>
+    <div class="card">
+      <p class="ct"><i class="ti ti-home" aria-hidden="true" style="font-size:14px;margin-right:5px;vertical-align:-2px"></i>Morning chores <span class="tag-kept">kept</span></p>
+      <p class="cs">Get ready, eat, sort the house. Brain off.</p>
+      <span class="badge bg">1 hr</span>
+    </div>
+  </div>
+
+  <p class="sl">Deep work — block 1</p>
+
+  <div class="block">
+    <div class="tc">8:00 – 9:00</div>
+    <div class="card">
+      <p class="ct"><i class="ti ti-brand-python" aria-hidden="true" style="font-size:14px;margin-right:5px;vertical-align:-2px"></i>SQL or Python — alternate days <span class="tag-kept">kept</span></p>
+      <p class="cs">SQL days: LeetCode SQL easy→medium. Python days: pandas problems on real datasets. Notebook is fine — push to GitHub.</p>
+      <span class="badge bp">1 hr · highest focus</span>
+    </div>
+  </div>
+
+  <div class="block">
+    <div class="tc">9:00 – 10:30</div>
+    <div class="card">
+      <p class="ct"><i class="ti ti-send" aria-hidden="true" style="font-size:14px;margin-right:5px;vertical-align:-2px"></i>Job applications — batch 1 <span class="tag-changed">quality over 50</span></p>
+      <p class="cs">Target 8–10 applications. Naukri, Internshala, LinkedIn. Tweak one bullet per role. After applying, send a short LinkedIn note to the HR or analyst. 50 blind clicks = 0 responses.</p>
+      <span class="badge bb">1.5 hrs</span>
+    </div>
+  </div>
+
+  <div class="block">
+    <div class="tc">10:30 – 11:00</div>
+    <div class="card">
+      <p class="ct"><i class="ti ti-coffee" aria-hidden="true" style="font-size:14px;margin-right:5px;vertical-align:-2px"></i>Breakfast + break <span class="tag-kept">kept</span></p>
+      <p class="cs">Eat properly. Step away from the screen.</p>
+      <span class="badge bg">30 min</span>
+    </div>
+  </div>
+
+  <p class="sl">Deep work — block 2</p>
+
+  <div class="block">
+    <div class="tc">11:00 – 12:30</div>
+    <div class="card">
+      <p class="ct"><i class="ti ti-chart-dots" aria-hidden="true" style="font-size:14px;margin-right:5px;vertical-align:-2px"></i>Project work <span class="tag-kept">kept</span></p>
+      <p class="cs">One active project. Build, clean, visualise, document. Commit to GitHub every single session — recruiters check this.</p>
+      <span class="badge bt">1.5 hrs</span>
+    </div>
+  </div>
+
+  <div class="block">
+    <div class="tc">12:30 – 1:30</div>
+    <div class="card">
+      <p class="ct"><i class="ti ti-sun-off" aria-hidden="true" style="font-size:14px;margin-right:5px;vertical-align:-2px"></i>Lunch + rest <span class="tag-changed">extended slightly</span></p>
+      <p class="cs">Full break. Don't eat in front of a screen.</p>
+      <span class="badge bg">1 hr</span>
+    </div>
+  </div>
+
+  <p class="sl">Deep work — block 3</p>
+
+  <div class="block">
+    <div class="tc">1:30 – 3:00</div>
+    <div class="card">
+      <p class="ct"><i class="ti ti-send" aria-hidden="true" style="font-size:14px;margin-right:5px;vertical-align:-2px"></i>Job applications — batch 2 <span class="tag-kept">kept</span></p>
+      <p class="cs">8–10 more applications. Follow up on apps older than 5 days. Connect with 2 HRs on LinkedIn. Check for any interview invites and respond immediately.</p>
+      <span class="badge bb">1.5 hrs</span>
+    </div>
+  </div>
+
+  <div class="block">
+    <div class="tc">3:00 – 4:00</div>
+    <div class="card">
+      <p class="ct"><i class="ti ti-math" aria-hidden="true" style="font-size:14px;margin-right:5px;vertical-align:-2px"></i>TCS NQT prep <span class="tag-changed">shifted, 1 hr</span></p>
+      <p class="cs">PrepInsta or IndiaBix. Quant + Reasoning first. Timed practice — NQT punishes slow solvers. One mock section per day.</p>
+      <span class="badge ba">1 hr</span>
+    </div>
+  </div>
+
+  <div class="block">
+    <div class="tc">4:00 – 4:30</div>
+    <div class="card">
+      <p class="ct"><i class="ti ti-player-pause" aria-hidden="true" style="font-size:14px;margin-right:5px;vertical-align:-2px"></i>Break <span class="tag-kept">kept</span></p>
+      <p class="cs">Rest. Snack. Don't scroll LinkedIn.</p>
+      <span class="badge bg">30 min</span>
+    </div>
+  </div>
+
+  <div class="block">
+    <div class="tc">4:30 – 6:00</div>
+    <div class="card">
+      <p class="ct"><i class="ti ti-school" aria-hidden="true" style="font-size:14px;margin-right:5px;vertical-align:-2px"></i>AccioJob prep <span class="tag-kept">kept</span></p>
+      <p class="cs">DA-focused interview prep. SQL case studies, business questions, Excel scenarios. Practice answering out loud — not just reading answers.</p>
+      <span class="badge bc">1.5 hrs</span>
+    </div>
+  </div>
+
+  <p class="sl">Evening</p>
+
+  <div class="block">
+    <div class="tc">6:00 – 7:30</div>
+    <div class="card">
+      <p class="ct"><i class="ti ti-walk" aria-hidden="true" style="font-size:14px;margin-right:5px;vertical-align:-2px"></i>Evening walk <span class="tag-kept">kept</span></p>
+      <p class="cs">Phone down if possible. This is your decompression, not optional.</p>
+      <span class="badge bg">1.5 hrs</span>
+    </div>
+  </div>
+
+  <div class="block">
+    <div class="tc">7:30 – 8:30</div>
+    <div class="card">
+      <p class="ct"><i class="ti ti-pencil" aria-hidden="true" style="font-size:14px;margin-right:5px;vertical-align:-2px"></i>Dinner + daily log <span class="tag-changed">replaces ML block</span></p>
+      <p class="cs">Eat. Then write: jobs applied, what you built, one thing you learned, tomorrow's goal. 15 min max for the log.</p>
+      <span class="badge bg">1 hr</span>
+    </div>
+  </div>
+
+  <div class="block">
+    <div class="tc">8:30 onwards</div>
+    <div class="card">
+      <p class="ct"><i class="ti ti-moon" aria-hidden="true" style="font-size:14px;margin-right:5px;vertical-align:-2px"></i>Wind down <span class="tag-cut">ML/GenAI block removed</span></p>
+      <p class="cs">No more screens. Sleep by 10–10:30 PM so your 6 AM is actually productive. ML/GenAI is a post-job goal — not a now goal.</p>
+      <span class="badge bg">rest</span>
+    </div>
+  </div>
+
+  <hr class="divider">
+
+  <div class="ok"><i class="ti ti-check" aria-hidden="true" style="font-size:14px;vertical-align:-2px;margin-right:5px"></i>Daily application target: <strong>16–20 quality apps</strong> across 2 batches. In 11 days = 180–220 applications in active pipeline. Far more effective than 50 blind ones.</div>
+</div>
